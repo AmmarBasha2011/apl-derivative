@@ -1,0 +1,20 @@
+{
+  "name": "derivative",
+  "package": "derivative",
+  "version": "1.0.0",
+  "title": "مكتبة derivative للغة APL",
+  "description": "مكتبة derivative للغة APL. كلمات عربية للغة APL تلف حزمة derivative.",
+  "entry": "derivative_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "derivative"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "derivative"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-derivative"
+}
